@@ -55,5 +55,5 @@ node server.js
 
 ## Author
 
-**Houssem Eddine Jabeur**, Full-Stack JavaScript Developer (Node.js, Angular, TypeScript, MongoDB)
+**Houssem Jabeur**, Full-Stack JavaScript Developer (Node.js, Angular, TypeScript, MongoDB)
 [LinkedIn](https://www.linkedin.com/in/jabeur-houssem)
